@@ -1,0 +1,189 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:black;
+color:#c0c0c0;
+ 
+transition: 0.7 s ease ; 
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 70px;
+}
+
+.logo img{
+width:55px;
+}
+
+.menu{
+display:flex;
+gap:40px;
+list-style:none;
+margin-left:auto;
+}
+
+.menu a{
+text-decoration:none;
+color:#c0c0c0;
+font-size:18px;
+transition:.3s;
+}
+
+.menu a:hover{
+color:#888;
+}
+
+
+
+/* Main Layout */
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:50px 70px;
+gap:50px;
+}
+
+.content{
+width:50%;
+}
+
+.content h1{
+font-size:55px;
+margin-bottom:20px;
+}
+
+.content p{
+line-height:1.8;
+font-size:20px;
+margin-bottom:20px;
+}
+
+.content a{
+color:#7f6cff;
+font-size:22px;
+text-decoration:none;
+}
+
+
+
+/* Big Product Image */
+
+.product-image img{
+width:500px;
+transition:.4s;
+}
+
+
+
+/* Gallery */
+
+.gallery{
+margin-top:50px;
+
+display:grid;
+grid-template-columns:repeat(5,90px);
+gap:25px;
+}
+
+.gallery img{
+
+width:85px;
+cursor:pointer;
+
+background:#111;
+padding:8px;
+border-radius:15px;
+
+transition:.3s;
+border:2px solid transparent;
+}
+
+.gallery img:hover{
+
+transform:scale(1.1);
+border-color:#666;
+
+}
+
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:14px 38px;
+border-radius:35px;
+
+background:linear-gradient(to bottom,#d7d7d7,#8f8f8f);
+color:#111;
+
+font-weight:bold;
+font-size:18px;
+text-decoration:none;
+
+box-shadow:
+0 4px 12px rgba(255,255,255,.15),
+inset 0 1px 1px rgba(255,255,255,.6);
+
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:
+0 8px 20px rgba(255,255,255,.25);
+}
+
+.btn:active{
+transform:scale(.97);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.content{
+width:100%;
+}
+
+.gallery{
+grid-template-columns:repeat(5,70px);
+justify-content:center;
+}
+
+.product-image img{
+width:350px;
+}
+
+}
+.footer{
+
+margin-top:70px;
+padding:30px 20px;
+
+text-align:center;
+
+color:#bfbfbf;
+font-size:16px;
+
+border-top:1px solid rgba(255,255,255,.15);
+
+background:rgba(255,255,255,.02);
+
+letter-spacing:1px;
+
+}
